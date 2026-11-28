@@ -67,6 +67,7 @@ Software engineer with **11 years** of shipping end to end: media-monitoring cra
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
 ![NATS](https://img.shields.io/badge/NATS-27AAE1?style=flat-square&logo=natsdotio&logoColor=white)
 
 **Cloud & DevOps**
@@ -125,7 +126,7 @@ Software engineer with **11 years** of shipping end to end: media-monitoring cra
 | **Paxel Market** | Paxel’s online marketplace for buyers, sellers and admins | Go, Vue, Nuxt, Elasticsearch, Talon.One |
 | **NGO donation & qurban sites** | Donation, zakat and qurban platform that NGOs still use to raise funds | Web, mobile-first |
 | **WhatsApp broadcast & CRM** | API, personal broadcasts and a shared inbox with AI agents | Rust, axum, SvelteKit, PostgreSQL, Redis |
-| **Media-monitoring crawlers** | Posts from X, Facebook, Instagram and news portals for NoLimit’s analytics | Crawlers, cluster ops |
+| **Media-monitoring crawlers** | Posts from X, Facebook, Instagram and news portals for NoLimit’s analytics | Scala, Node.js, Kafka, MySQL |
 
 > 📁 Screenshots and details on my [website](https://singham.pages.dev)
 
