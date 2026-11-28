@@ -126,7 +126,6 @@ Software engineer with **11 years** of shipping end to end: media-monitoring cra
 | **NGO donation & qurban sites** | Donation, zakat and qurban platform that NGOs still use to raise funds | Web, mobile-first |
 | **WhatsApp broadcast & CRM** | API, personal broadcasts and a shared inbox with AI agents | Rust, axum, SvelteKit, PostgreSQL, Redis |
 | **Media-monitoring crawlers** | Posts from X, Facebook, Instagram and news portals for NoLimit’s analytics | Crawlers, cluster ops |
-| **[Lelap](https://github.com/singhamlagatari/Lelap)** | macOS menu bar app for display sleep and system sleep | Swift |
 
 > 📁 Screenshots and details on my [website](https://singham.pages.dev)
 
