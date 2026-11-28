@@ -142,7 +142,7 @@ Software engineer with **11 years** of shipping end to end: media-monitoring cra
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./work-stats-dark.svg">
-    <img src="./work-stats-light.svg" width="760" alt="4,000+ commits across 80+ private repositories, 2018 to 2026: eDOT 1,983, Paxel 428, Ada Ide 1,047, Other projects 633. Top languages by lines changed: Go 48%, TypeScript 19%, Kotlin 11%, Swift 8%, PHP 8%.">
+    <img src="./work-stats-light.svg" width="760" alt="4,000+ commits across 80+ private repositories, 2018 to 2026: eDOT 1,983, Paxel 428, Ada Ide 1,047, Other projects 631. Top languages by lines changed: Go 48%, TypeScript 19%, Kotlin 11%, Swift 8%, PHP 8%.">
   </picture>
 </p>
 
